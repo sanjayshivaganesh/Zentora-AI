@@ -1,0 +1,25 @@
+{
+  "hotkeys": {
+    "next": "n",
+    "previous": "p",
+    "toggle_summary": "s",
+    "pause": " ",
+    "follow_up": "q",
+    "settings_menu": "m",
+    "scan-math": "x",
+    "read-screen": "r",
+    "explain-math": "e"
+  },
+  "voice_rate": 140,
+  "voice_volume": 0.30000000000000016,
+  "default_output": "summary",
+  "cache_enabled": true,
+  "edge_driver_path": "C:/Users/Sanjay Shivaganesh/Downloads/edgedriver_win64/msedgedriver.exe",
+  "mathpix_enabled": false,
+  "math_detection_threshold": 1,
+  "mathpix_app_id": "",
+  "mathpix_app_key": "",
+  "pix2tex_enabled": false,
+  "openrouter_api_key": "",
+  "tesseract_cmd": "C:/Program Files/Tesseract-OCR/tesseract.exe"
+}

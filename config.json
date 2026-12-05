@@ -1,0 +1,7 @@
+{
+  "openrouter_api_key": "",
+  "model": "xai/grok-4", 
+  "default_output": "summary",
+  "ocr_language": "eng"
+}
+
